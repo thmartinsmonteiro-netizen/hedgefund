@@ -1,6 +1,6 @@
-# Paper fund summary, 2026-12-11
+# Paper fund summary, 2026-12-15
 
-NAV US$101,884 | cum +1.88% | core bench -7.13% | cash bench +1.00% | drawdown 0.00% | open 0
+NAV US$101,929 | cum +1.93% | core bench -7.76% | cash bench +1.05% | drawdown 0.00% | open 0
 Flags: none
 
 ## Limits
@@ -9,4 +9,4 @@ Flags: none
 ## Positions held
 
 ## Catalysts and gates within 14 days
-- EYDAP:ATSE: 2026-09-30 (-72.0 d)
+- EYDAP:ATSE: 2026-09-30 (-76.0 d)
