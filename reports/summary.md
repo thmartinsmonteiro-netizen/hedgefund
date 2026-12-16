@@ -1,6 +1,6 @@
 # Paper fund summary, 2026-12-15
 
-NAV US$101,929 | cum +1.93% | core bench -7.76% | cash bench +1.05% | drawdown 0.00% | open 0
+NAV US$101,929 | cum +1.93% | core bench -9.09% | cash bench +1.05% | drawdown 0.00% | open 0
 Flags: none
 
 ## Limits
