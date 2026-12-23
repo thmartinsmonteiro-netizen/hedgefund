@@ -1,4 +1,4 @@
 ticker,name,instrument,status,sleeve,country,qty,cost_basis_usd,last_close,close_date,mv_usd,pnl_usd,pnl_pct,pct_nav,target_price,upside_to_target,catalyst_date,days_to_catalyst,kill_criteria
-EYDAP:ATSE,Athens Water Supply & Sewerage,equity,closed,Satellite,Greece,0,,11.0,2026-12-21,,,,,15.3,0.3909,2026-09-30,-82.0,H1 rev < EUR200m; pricing reopened by RAAEY/ministry; net debt before FY27
-SAPR11:B3,Sanepar,equity,watchlist,Satellite,Brazil,0,,34.650002,2026-12-21,,,,,,,,,n/a until dated
-LIGT3:B3,Light S.A.,equity,gated,Satellite,Brazil,0,,2.6,2026-12-21,,,,,,,,,
+EYDAP:ATSE,Athens Water Supply & Sewerage,equity,closed,Satellite,Greece,0,,11.14,2026-12-22,,,,,15.3,0.3734,2026-09-30,-83.0,H1 rev < EUR200m; pricing reopened by RAAEY/ministry; net debt before FY27
+SAPR11:B3,Sanepar,equity,watchlist,Satellite,Brazil,0,,34.560001,2026-12-22,,,,,,,,,n/a until dated
+LIGT3:B3,Light S.A.,equity,gated,Satellite,Brazil,0,,2.5,2026-12-22,,,,,,,,,
