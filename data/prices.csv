@@ -599,3 +599,11 @@ date,symbol,close,close_date,source,status
 2026-12-25,IWDA.L,141.25,2026-12-24,yfinance,lagged
 2026-12-25,LIGT3.SA,2.44,2026-12-23,yfinance,lagged
 2026-12-25,SAPR11.SA,34.049999,2026-12-23,yfinance,lagged
+2026-12-28,BRLUSD=X,0.177082,2026-12-28,yfinance,ok
+2026-12-28,CHFUSD=X,1.159434,2026-12-28,yfinance,ok
+2026-12-28,EURUSD=X,1.069839,2026-12-28,yfinance,ok
+2026-12-28,EYDAP.AT,10.98,2026-12-28,yfinance,ok
+2026-12-28,GBPUSD=X,1.278593,2026-12-28,yfinance,ok
+2026-12-28,IWDA.L,141.25,2026-12-24,yfinance,lagged
+2026-12-28,LIGT3.SA,2.45,2026-12-28,yfinance,ok
+2026-12-28,SAPR11.SA,33.650002,2026-12-28,yfinance,ok
